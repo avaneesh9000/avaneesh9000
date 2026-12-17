@@ -1,59 +1,63 @@
-### Hi there 👋
-
-<!--
-**lovepytho/lovepytho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-### Hey There It's Avaneesh, Owner Of [LeadMusic](https://discord.com/api/oauth2/authorize?client_id=1074661547827273810&permissions=1949577896928&scope=applications.commands%20bot)
-
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=lovepytho" alt="sujal-ops-cyber" /> </p>
-
-![Discord](https://discord.c99.nl/widget/theme-2/881460555389489172.png)
-
-<a href="https://discord.gg/mrCVJcX8My">
-
-  <img align="left" alt="Discord Server" width="16px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/discord.svg" />
-
-</a>
-
-
-
-<a href="https://instagram.com/avaneesh_chan/">
-
-  <img align="left" alt="Instagram" width="16px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />
-
-</a>
-
-<br />
-
-**Languages and Tools:** &nbsp;
-
- <code><img height="15" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code> <code><img height="15" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code> <code><img height="15" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png"></code> <code><img height="15" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png"></code> <code><img height="15" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png"></code>
-
- 
+<p align="center">
+  <img src="assets/profile-banner.svg" width="100%" alt="Avaneesh Reddy — Developer, Founder, Builder" />
+</p>
 
 <p align="center">
+  <a href="https://www.zovrik.in"><img src="https://img.shields.io/badge/FOUNDER-Z%C5%8CVRIK-8B5CF6?style=for-the-badge&labelColor=0D0B16" alt="Founder of Zovrik" /></a>
+  <img src="https://img.shields.io/badge/BASED_IN-INDIA-242033?style=for-the-badge" alt="Based in India" />
+  <img src="https://komarev.com/ghpvc/?username=lovepytho&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lovepytho&theme=radical&hide_langs_below=1&layout=compact" />
+I'm a developer and technology enthusiast who enjoys turning ideas into useful digital products. I like exploring emerging technology, building for the web, and learning by making things.
 
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=lovepytho&show_icons=true&theme=radical&line_height=21" alt="github stats"/>
+## ✦ Currently building
 
- 
+### [Zōvrik](https://www.zovrik.in)
+*The next idea deserves a better website.*
 
-  
+I'm building **Zōvrik**, a web venture focused on distinctive, modern digital experiences.
 
-### Also Available In
+- Creating modern websites and full-stack web applications.
+- Exploring AI-powered website experiences.
+- Building interactive interfaces, animations, and 3D web experiences.
+- Working across authentication, databases, deployments, and payment workflows.
 
-[Discord](https://discord.gg/groot)<br>
+## ✦ The toolkit
 
-[YouTube](https://youtube.com/channel/UCWq2JVhPGIQJOKr35rSVhiw)
+<p>
+  <img src="https://skillicons.dev/icons?i=js,python,c,java,html,css,react,nextjs,supabase,vercel,git,github&theme=dark" alt="Technologies and tools" />
+</p>
+
+## ✦ What I'm exploring
+
+- Artificial Intelligence & Machine Learning
+- Full-stack development
+- Creative web development
+- UI engineering and interactive experiences
+
+## ✦ GitHub activity
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=lovepytho&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=8B5CF6&text_color=C9D1D9" alt="GitHub statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lovepytho&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=lovepytho&hide_border=true&background=0D1117&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6&sideLabels=C9D1D9&dates=777777" alt="GitHub contribution streak" />
+</p>
+
+## ✦ Elsewhere
+
+<p>
+  <a href="https://www.zovrik.in">WEBSITE</a> &nbsp;·&nbsp;
+  <a href="https://github.com/lovepytho">GITHUB</a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/avaneesh_chan/">INSTAGRAM</a> &nbsp;·&nbsp;
+  <a href="https://youtube.com/channel/UCWq2JVhPGIQJOKr35rSVhiw">YOUTUBE</a>
+</p>
+
+---
+
+<p align="center">
+  <sub>DESIGNED BY CURIOSITY. BUILT WITH PURPOSE.</sub><br/>
+  <sub>© AVANEESH REDDY</sub>
+</p>

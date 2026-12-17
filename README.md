@@ -51,8 +51,7 @@ I'm building **Zōvrik**, a web venture focused on distinctive, modern digital e
 <p>
   <a href="https://www.zovrik.in">WEBSITE</a> &nbsp;·&nbsp;
   <a href="https://github.com/lovepytho">GITHUB</a> &nbsp;·&nbsp;
-  <a href="https://instagram.com/avaneesh_chan/">INSTAGRAM</a> &nbsp;·&nbsp;
-  <a href="https://youtube.com/channel/UCWq2JVhPGIQJOKr35rSVhiw">YOUTUBE</a>
+  <a href="https://instagram.com/avaneeshreddy_99/">INSTAGRAM</a>
 </p>
 
 ---

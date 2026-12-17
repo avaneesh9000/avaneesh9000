@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Avaneesh Reddy — Developer, Founder, Builder" />
+  <img src="assets/Neon%20Purple%20Developer%20Profile%20README.png" width="100%" alt="Avaneesh Reddy — Developer, Founder, Builder" />
 </p>
 
 <p align="center">
